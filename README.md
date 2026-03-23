@@ -1,2 +1,6 @@
-# E-mail-SMS-Spam-Detector
-This Python-based E-mail/SMS Spam Detector uses supervised machine learning and NLP to classify messages as "Spam" or "Ham." By leveraging TF-IDF vectorization and algorithms like Naive Bayes, it accurately identifies phishing and unsolicited text. A robust, data-driven solution for enhancing security across mail and mobile platforms.
+All You need to know is in the "sms spam detector.ipynb" file
+
+How to run?
+step 1 : Copy all the files from repo. to a folder
+step 2 : install the required libraries as per the "app.py" file
+step 3 : Run the "app.py" file using Command 
